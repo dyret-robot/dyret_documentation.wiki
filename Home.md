@@ -6,7 +6,7 @@ Welcome to the dyret_documentation wiki!
   * [Hardware](https://github.com/dyret-robot/dyret_documentation/wiki/Getting-started-(dyret_hardware))
 
 ## Documentation
-  * Interface
+  * [Interface](https://github.com/dyret-robot/dyret_documentation/wiki/Interface)
   * [Leg Configuration](https://github.com/dyret-robot/dyret_documentation/wiki/Leg-Configuration)
 
 ## Packages
