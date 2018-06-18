@@ -9,7 +9,7 @@ Welcome to the dyret_documentation wiki!
   * Interface
 
 ## Packages
-  * dyret_common
-  * dyret_simulation
-    * Reseting the simulation
-  * dyret_hardware
+  * `dyret_common`
+  * `dyret_simulation`
+    * [Changing initial pose](https://github.com/dyret-robot/dyret_documentation/wiki/Changing-initial-pose-(dyret_simulation))
+  * `dyret_hardware`
