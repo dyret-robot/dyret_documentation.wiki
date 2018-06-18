@@ -3,7 +3,7 @@ Welcome to the dyret_documentation wiki!
 ## Getting started
   * [Install and configure](https://github.com/dyret-robot/dyret_documentation/wiki/Install-and-configure-(getting-started))
   * [Simulation](https://github.com/dyret-robot/dyret_documentation/wiki/Getting-started-(dyret_simulation))
-  * Hardware
+  * [Hardware](https://github.com/dyret-robot/dyret_documentation/wiki/Getting-started-(dyret_hardware))
 
 ## Documentation
   * Interface
