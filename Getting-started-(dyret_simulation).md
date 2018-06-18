@@ -133,5 +133,5 @@ To understand more of what `DyRET` publishes and subscribes to, [see this page](
 Hopefully you will now have an idea of how to proceed with `DyRET` in simulation. Thanks to ROS, controllers you make for simulation should work with the real robot, but remember [the reality gap!](https://link.springer.com/chapter/10.1007/3-540-59496-5_337)
 
 More documentation of simulation with `DyRET`:
-- [Changing initial Pose]()
+- [Changing initial Pose](https://github.com/dyret-robot/dyret_documentation/wiki/Changing-initial-pose-(dyret_simulation))
 - [Physics engine parameters]()
