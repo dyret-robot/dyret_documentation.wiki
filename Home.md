@@ -7,6 +7,7 @@ Welcome to the dyret_documentation wiki!
 
 ## Documentation
   * Interface
+  * [Leg Configuration](https://github.com/dyret-robot/dyret_documentation/wiki/Leg-Configuration)
 
 ## Packages
   * `dyret_common`
