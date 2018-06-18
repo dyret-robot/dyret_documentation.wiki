@@ -12,4 +12,5 @@ Welcome to the dyret_documentation wiki!
   * `dyret_common`
   * `dyret_simulation`
     * [Changing initial pose](https://github.com/dyret-robot/dyret_documentation/wiki/Changing-initial-pose-(dyret_simulation))
+    * [Simulation environment](https://github.com/dyret-robot/dyret_documentation/wiki/Environment-(dyret_simulation))
   * `dyret_hardware`
