@@ -2,7 +2,7 @@ Welcome to the dyret_documentation wiki!
 
 ## Getting started
   * Install and configure
-  * Simulation
+  * [Simulation](https://github.com/dyret-robot/dyret_documentation/wiki/Getting-started-(dyret_simulation))
   * Hardware
 
 ## Documentation
