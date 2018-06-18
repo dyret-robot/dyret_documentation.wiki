@@ -22,7 +22,7 @@ The prismatic joints are laid out as follows:
 
 On the left we see the numbering arrangement for the prismatic joints. The legs follow the same arrangement as revolute joints and the only change is in the number of prismatic joints compared to revolute. To calculate the single dimension index of a prismatic joint use `leg_number * 2 + joint_number`. On the right we have illustrated the maximum extension of both joints.
 
-The interface to the prismatic joints are slightly different compared to revolute joints. For revolute we require all joints to be present to change a single angle, for prismatic we also support an array of length two. If the [`Pose.msg [prismatic]`](https://github.uio.no/robin/dyret_common/blob/next/msg/Pose.msg) is sent with only two arguments then simulation and hardware will interpret that as a command to change all prismatic joints, all joint `0` will be set to the first value and all joint `1` will be set to the second value. 
+The interface to the prismatic joints are slightly different compared to revolute joints. For revolute we require all joints to be present to change a single angle, for prismatic we also support an array of length two. If the [`Pose.msg [prismatic]`](https://github.com/dyret-robot/dyret_common/blob/next/msg/Pose.msg) is sent with only two arguments then simulation and hardware will interpret that as a command to change all prismatic joints, all joint `0` will be set to the first value and all joint `1` will be set to the second value. 
 
 ### Limits
 The limits of the prismatic joints are set to `25 mm` for all joint `0` and `100 mm` for all joint `1`. Any value between that is accepted and anything above is ignored with a warning.
