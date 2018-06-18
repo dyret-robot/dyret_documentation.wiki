@@ -124,7 +124,7 @@ $ rosrun dyret_morph changer.py 25 0.0
 Remember that the maximum range for the upper extension joints are `[0, 25.0]` (in mm) and the lower extension joints travels from `[0, 100]mm`.
 
 ## `DyRET` input and output
-To understand more of what `DyRET` publishes and subscribes to, [see this page]().
+To understand more of what `DyRET` publishes and subscribes to, [see this page](https://github.com/dyret-robot/dyret_documentation/wiki/Interface).
 
 ## Simulation caveats
 - When using Gazebo and ROS for experiments it is important to know that by default **there is no synchronization**. By that we mean that Gazebo will never stop and wait for your ROS code. Usually this works fine because physics simulation takes more computation than control algorithms, but it is important to always be aware of this fact. This can be solved by creating a custom plugin for Gazebo, but it is not implemented in `dyret_gazebo_plugin`.
