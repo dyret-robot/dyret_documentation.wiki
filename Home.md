@@ -2,8 +2,8 @@ Welcome to the dyret_documentation wiki!
 
 ## Getting started
   * [Install and configure](https://github.com/dyret-robot/dyret_documentation/wiki/Install-and-configure-(getting-started))
-  * [Simulation](https://github.com/dyret-robot/dyret_documentation/wiki/Getting-started-(dyret_simulation))
-  * [Hardware](https://github.com/dyret-robot/dyret_documentation/wiki/Getting-started-(dyret_hardware))
+  * [In simulation](https://github.com/dyret-robot/dyret_documentation/wiki/Getting-started-(dyret_simulation))
+  * [In hardware](https://github.com/dyret-robot/dyret_documentation/wiki/Getting-started-(dyret_hardware))
 
 ## Documentation
   * [Interface](https://github.com/dyret-robot/dyret_documentation/wiki/Interface)
@@ -17,3 +17,7 @@ Welcome to the dyret_documentation wiki!
   * `dyret_hardware`
   * `dyret_actuatorBoard`
     * [Compile and program](https://github.com/dyret-robot/dyret_documentation/wiki/Compile-(dyret_actuatorBoard))
+
+## The hardware robot
+The CAD design is currently available as a [zip-download](http://robotikk.net/sources/cad.zip), but future versions will be converted to a version-controlled release.
+  * [Bill of Materials](https://github.com/dyret-robot/dyret_documentation/wiki/BOM-(robot-hardware))
