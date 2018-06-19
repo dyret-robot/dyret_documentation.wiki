@@ -48,6 +48,7 @@ Each corner of the base needs a two body part either milled in aluminum or 3d pr
   * 2 x ``cableCarrierHolder_LA3_mirrored``
   * 4 x ``LA3_optoAdapter``
   * 4 x ``optoForceAdapter``
+  * 4 x ``toe``
   * 1 x Dynamixel FR08-H101_part
   * 1.5m x IGUS TS-04-07 linear guide rail
   * 8 x IGUS TW-04-07 carriage
@@ -56,7 +57,6 @@ Each corner of the base needs a two body part either milled in aluminum or 3d pr
   * 4 x Thomson lead screw nut SB6x1M
   * 1.25m x IGUS EChains 03.05.010.0 cable carriers
   * 4 x IGUS 03.05.12Z cable carrier mounting bracket set
-  * 4 x ''toe''
 
 ## Motors and electronics:
 We are using commercially available servos from Dynamixel for all rotational joints:
