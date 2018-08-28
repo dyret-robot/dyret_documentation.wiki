@@ -71,3 +71,15 @@ We are using some encoders we had lying around, but any analog output encoder ca
 
 ### Other:
 In addition to these parts, there are various metric screws, nuts, loctite, cables etc. Please contact us if you intend to duplicate parts of the hardware build and have any questions.
+
+## Price:
+Price will be very dependent on how you make your parts (3d print or mill), and what you make them out of. Servos and other electronics can also be chosen freely. We have tried making a short list for a (very) rough estimate:
+
+Dynamixel servos: 4300USD
+Dynamixel aluminum brackets: 300USD
+DC motors: 300USD
+Arduino and custom board: 100USD
+Mechanical parts: 1000USD
+Electronics: 500USD
+
+Total rough estimate: 6500USD
