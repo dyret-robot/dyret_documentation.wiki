@@ -54,3 +54,12 @@ The robot is now ready to receive commands from a controller. We will be using t
 $ roslaunch dyret_controller fullController.launch
 ```
 This runs the `dyret_controller` package, and the robot should now move slowly into its restpose.
+
+### Using remotes
+Details on persistent key mappings in ubuntu for a remote can be found here: https://askubuntu.com/questions/749660/how-persistently-remap-keys-in-ubuntu-16-04
+
+We are currently using the following for our remote:
+```
+xmodmap -e "keycode 112 = r"
+xmodmap -e "keycode 117 = Return"
+```
