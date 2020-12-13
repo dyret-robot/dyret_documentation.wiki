@@ -8,6 +8,7 @@ Welcome to the dyret_documentation wiki!
 ## Documentation
   * [Interface](https://github.com/dyret-robot/dyret_documentation/wiki/Interface)
   * [Leg Configuration](https://github.com/dyret-robot/dyret_documentation/wiki/Leg-Configuration)
+  * [Optoforce leg sensor datasheet](https://github.com/dyret-robot/dyret_documentation/raw/master/OMD-20-SH-80N%20DATASHEET.pdf)
 
 ## Packages
   * [`dyret_common`](https://github.com/dyret-robot/dyret_documentation/wiki/Interface)
